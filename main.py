@@ -1,0 +1,1 @@
+print('He thong Quan ly Sinh vien v1.0')
